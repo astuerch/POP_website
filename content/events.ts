@@ -122,10 +122,12 @@ export const events: Event[] = [
       "The other side is what happens to that science once it reaches the shelf. Probiotics, fermented foods and gut-health claims sell far faster than the evidence arrives, so we'll take apart a few of the promises on those labels and see which ones hold up.",
       "Speakers to be announced.",
     ],
-    // Date not fixed yet: no `startsAt`, so no countdown runs.
-    isoDate: "2027-02-01",
-    isTentative: true,
-    dateLabel: "February 2027 · Date coming soon",
+    isoDate: "2027-02-09",
+    // Start time only: the run of show isn't set yet, so no doors/talks split.
+    // CET (UTC+1) in February. The home-page countdown targets this moment.
+    startsAt: "2027-02-09T18:30:00+01:00",
+    isTentative: false,
+    dateLabel: "Tue, Feb 9, 2027 · 18:30",
     location: "Zürich, Switzerland",
     venue: "Labor5",
     city: "Zürich",
