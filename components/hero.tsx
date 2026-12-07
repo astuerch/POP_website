@@ -29,14 +29,21 @@ export async function Hero() {
 
   return (
     <section className="bg-brand-night relative isolate overflow-hidden border-b border-white/10 text-white">
+      {/* POP 02 at the Amboss Rampe. The file is already cropped on its right
+          side so the crowd sits away from the headline: the hero frame is far
+          wider than the photo, so `cover` only ever trims top and bottom and
+          a horizontal object-position would do nothing. */}
       <Image
         fill
         priority
-        src="/images/hero/crowd_pop.jpg"
-        alt="A POP Impact Lab crowd gathered in conversation."
-        className="object-cover object-[50%_72%]"
+        src="/images/hero/pop02-crowd.jpg"
+        alt="The audience at a POP Impact Lab evening in Zürich, lit in purple."
+        className="object-cover object-[50%_60%]"
+        sizes="100vw"
       />
-      <div className="from-brand-night/90 absolute inset-0 bg-gradient-to-r via-black/60 to-black/25" />
+      {/* Darker than the previous photo needed: this one is bright and busy
+          where the headline sits. */}
+      <div className="from-brand-night/95 absolute inset-0 bg-gradient-to-r via-black/75 to-black/45" />
       <div className="to-brand-night/60 absolute inset-0 bg-gradient-to-b from-transparent via-transparent" />
       <Glow className="-top-32 -right-24 hidden h-[500px] w-[500px] sm:block" />
       <div className="relative mx-auto max-w-7xl px-6 py-12 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
