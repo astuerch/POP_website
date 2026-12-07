@@ -30,12 +30,12 @@
   "howPopWorks": {
     "eyebrow": "So funktioniert POP",
     "title": "Wissenschaft im Gespräch — für das echte Leben",
-    "card1Title": "Eine mutige Frage",
-    "card1Body": "Wir wählen ein Thema, das die Zukunft prägt.",
-    "card2Title": "Forscher im Raum",
-    "card2Body": "Junge Wissenschaftler von ETH und UZH.",
-    "card3Title": "Offenes Gespräch",
-    "card3Body": "Kein Panel, kein Podium. Das Wort gehört allen."
+    "card1Title": "Eine drängende Frage",
+    "card1Body": "Jede Ausgabe beginnt mit einer Frage, die ohnehin schon gestellt wird. Eine, die dein Leben jetzt betrifft und prägt, was als Nächstes kommt. Um sie herum bauen wir den Abend.",
+    "card2Title": "Zwei Perspektiven",
+    "card2Body": "Zwei Fachleute, zwei Blickwinkel: einer aus der Forschung, einer aus der Industrie. Wir bereiten beide Talks wochenlang vor, damit zwei Perspektiven entstehen, die zusammenpassen. Kein Fachjargon, kein Vorwissen.",
+    "card3Title": "Dann übernimmt der Raum",
+    "card3Body": "Die Talks enden, die Fragen nicht. Noch ein Drink, die Musik, die Speaker noch da. Du gehst mit Fakten und mit mehr zum Nachdenken."
   },
   "socialProof": {
     "quote": "Ein Raum voller <lilac>Neugier</lilac>, <nb>unterschiedlicher <lilac>Perspektiven</lilac></nb> <nb>und echter <lilac>Gespräche</lilac>.</nb>",
@@ -103,13 +103,17 @@
     "eyebrow": "Über POP",
     "title": "über POP",
     "para1": "Wissenschaft prägt unsere Welt.\nDie meisten Menschen sind nicht Teil des Gesprächs.\nDas ändern wir.",
-    "para2": "POP Impact Lab übersetzt komplexe Forschung in öffentlichen Dialog. Wir bringen bahnbrechende Themen in Räume, wo Menschen sich bereits treffen.\n\nKein Fachjargon. Kein intellektuelles Gehabe. Keine akademische Distanz. Nur echte Fragen. Und Raum zum Denken.\n\nWir arbeiten mit jungen Forschern von ETH Zürich und UZH zusammen, die möchten, dass ihre Arbeit über die Wissenschaft hinaus wirkt. Denn Wissen sollte nicht hinter verschlossenen Türen bleiben. Die Öffentlichkeit verdient Zugang zu den Ideen, die ihre Zukunft prägen.",
+    "para2": "POP Impact Lab übersetzt komplexe Forschung in öffentlichen Dialog. Wir bringen bahnbrechende Themen in Räume, wo Menschen sich bereits treffen.\n\nKein Fachjargon. Kein intellektuelles Gehabe. Keine akademische Distanz. Nur echte Fragen. Und Raum zum Denken.",
     "teamTitle": "Unser Team",
     "teamSubtitle": "Drei Köpfe. Eine Mission: Wissenschaft für die Gesellschaft öffnen.",
     "teamMotto": "Drei Frauen, verschiedene Kulturen, eine gemeinsame Weigerung: die Wissenschaft, die unsere Zukunft prägt, ausser Reichweite zu lassen.",
     "readStory": "Unsere Geschichte lesen",
     "teamName": "Das Team",
-    "teamKicker": "Wer wir sind"
+    "teamKicker": "Wer wir sind",
+    "speakersEyebrow": "Die Speaker",
+    "speakersBody": "Forschenden wird kaum beigebracht, wie man mit Menschen ausserhalb des eigenen Fachs spricht. Vor jedem POP setzen wir uns mit unseren Speakern zusammen, meist junge Wissenschaftlerinnen und Wissenschaftler von ETH Zürich und UZH, und suchen mit ihnen die Version ihrer Forschung, die ein Raum voller Fremder wirklich hören will. Die wenigsten wurden je darum gebeten. Was du am Abend hörst, ist klar, weil daran gearbeitet wurde, und die Forschenden gehen mit einer Fähigkeit nach Hause, die in ihrer Ausbildung selten vorkommt.",
+    "whyEyebrow": "Warum das zählt",
+    "whyBody": "Entscheidungen über deine Gesundheit, deine Arbeit und das, was in deinem Feed landet, beruhen auf Daten, die die meisten nie zu sehen bekommen. Wir legen sie dir in verständlicher Sprache vor, mit den offenen Fragen und den Widersprüchen, und überlassen die Schlüsse dir. Meinungen, die auf Wissen beruhen, machen die öffentliche Debatte erst lohnend."
   },
   "gallery": {
     "eyebrow": "Galerie",

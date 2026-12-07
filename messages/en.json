@@ -30,12 +30,12 @@
   "howPopWorks": {
     "eyebrow": "How POP works",
     "title": "Conversation-first science, built for real life",
-    "card1Title": "A bold question",
-    "card1Body": "We pick a topic shaping the future.",
-    "card2Title": "Researchers in the room",
-    "card2Body": "Young scientists from ETH and UZH.",
-    "card3Title": "Open conversation",
-    "card3Body": "No panel, no podium. The floor is everyone's."
+    "card1Title": "One restless question",
+    "card1Body": "Every edition starts with a question people are already asking. One that touches your life now and shapes what comes next. We build the evening around it.",
+    "card2Title": "Two perspectives",
+    "card2Body": "Two specialists, two vantage points: one from research, one from industry. We prepare both talks for weeks, so you get two angles that connect. No jargon, no prior knowledge.",
+    "card3Title": "Then the room takes over",
+    "card3Body": "The talks end, the questions don't. Another drink, the music, the speakers still around. You leave with facts and more to think with."
   },
   "socialProof": {
     "quote": "A room full of <lilac>curiosity</lilac>, <nb>different <lilac>perspectives</lilac></nb> <nb>and real <lilac>conversations</lilac>.</nb>",
@@ -103,13 +103,17 @@
     "eyebrow": "About POP",
     "title": "about POP",
     "para1": "Science shapes our world.\nMost people are not part of the conversation.\nWe change that.",
-    "para2": "POP Impact Lab translates complex research into public dialogue. We bring cutting-edge topics into spaces where people already meet.\n\nNo jargon. No intellectual performance. No academic distance. Just real questions. And room to think.\n\nWe work with young researchers from ETH Zurich and UZH who want their work to matter beyond academia. Because knowledge should not stay behind closed doors. The public deserves access to the ideas that shape their future.",
+    "para2": "POP Impact Lab translates complex research into public dialogue. We bring cutting-edge topics into spaces where people already meet.\n\nNo jargon. No intellectual performance. No academic distance. Just real questions. And room to think.",
     "teamTitle": "Meet the team",
     "teamSubtitle": "Three minds. One mission: open science to society.",
     "teamMotto": "Three women, different cultures, one shared refusal: letting the science that shapes our future stay out of reach.",
     "readStory": "Read our full story",
     "teamName": "The team",
-    "teamKicker": "Who we are"
+    "teamKicker": "Who we are",
+    "speakersEyebrow": "The speakers",
+    "speakersBody": "Researchers are rarely taught how to speak to anyone outside their field. Before each POP we sit down with our speakers, most of them young scientists from ETH Zurich and UZH, and help them find the version of their research that a room full of strangers actually wants to hear. Most have never been asked to do that. What you hear on the night is clear by design, not by luck, and the scientist walks away with a skill their training rarely includes.",
+    "whyEyebrow": "Why it matters",
+    "whyBody": "Decisions about your health, your work and what reaches your feed are made on evidence most people never see. We put that evidence in front of you in plain language, with the open questions and the disagreements included, and leave the conclusions to you. Opinions built on knowledge are what makes public debate worth having."
   },
   "gallery": {
     "eyebrow": "Gallery",

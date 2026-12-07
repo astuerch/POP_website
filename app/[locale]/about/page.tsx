@@ -75,6 +75,28 @@ export default async function AboutPage() {
           </section>
         </AnimatedSection>
 
+        {/* How we work: the intro above states what POP refuses to be, these
+            two columns say how we get there. Full width and below the photo,
+            so the intro column stays short next to it. */}
+        <AnimatedSection className="mt-16 sm:mt-24" amount={0.05}>
+          <section className="border-t border-white/10 pt-12 sm:pt-16">
+            <div className="grid gap-10 md:grid-cols-2 md:gap-14">
+              <div className="space-y-4">
+                <Eyebrow as="h2">{t("speakersEyebrow")}</Eyebrow>
+                <p className="text-brand-mist max-w-xl text-base leading-7 sm:text-lg sm:leading-8">
+                  {t("speakersBody")}
+                </p>
+              </div>
+              <div className="space-y-4">
+                <Eyebrow as="h2">{t("whyEyebrow")}</Eyebrow>
+                <p className="text-brand-mist max-w-xl text-base leading-7 sm:text-lg sm:leading-8">
+                  {t("whyBody")}
+                </p>
+              </div>
+            </div>
+          </section>
+        </AnimatedSection>
+
         {/* Team: circular portraits, evocative titles, full bios and social
             links — matching the visual language of the rest of the site. */}
         <AnimatedSection className="mt-16 sm:mt-28" delay={0.05} amount={0.05} variant="fade">
