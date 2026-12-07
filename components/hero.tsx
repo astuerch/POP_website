@@ -38,7 +38,9 @@ export async function Hero() {
         priority
         src="/images/hero/pop02-crowd.jpg"
         alt="The audience at a POP Impact Lab evening in Zürich, lit in purple."
-        className="object-cover object-[50%_60%]"
+        // 72% keeps the crop low in the frame, on the audience rather than on
+        // the stage: the heads are at the bottom of the photo.
+        className="object-cover object-[50%_72%]"
         sizes="100vw"
       />
       {/* Darker than the previous photo needed: this one is bright and busy
